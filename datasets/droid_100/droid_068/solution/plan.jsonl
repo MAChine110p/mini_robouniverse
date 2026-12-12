@@ -1,0 +1,6 @@
+{"episode": 67, "stage": "toy_microwave_door_joint:joint_approach", "passed": false, "reason": "toy_microwave_door_joint 位移或角度为 0.000，目标 -0.800 ± 0.200"}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.8366871209670739, -0.18927944365624003, 0.3575], "rotation": [[-0.10199072760400063, -0.9947853494512304, -0.0], [-0.9947853494512304, 0.10199072760400063, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "wait", "parameters": {"seconds": 0.6}}

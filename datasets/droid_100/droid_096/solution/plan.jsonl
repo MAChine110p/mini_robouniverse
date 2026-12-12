@@ -1,0 +1,11 @@
+{"episode": 95, "stage": "letter_tile_a:carry", "passed": false, "reason": "7.124s 穿模 12.1 mm（world#4 / letter_tile_a#34）"}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.56, -0.08, 0.14478448853687897], "rotation": [[-0.16918234906699603, 0.9855847669095608, -0.0], [0.9855847669095608, 0.16918234906699603, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": false, "position": 0.25}}
+{"operation": "move_pose", "parameters": {"position": [0.56, -0.08, 0.03478448915956766], "rotation": [[-0.16918234906699603, 0.9855847669095608, -0.0], [0.9855847669095608, 0.16918234906699603, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.56, -0.08, 0.12978448915956767], "rotation": [[-0.16918234906699603, 0.9855847669095608, -0.0], [0.9855847669095608, 0.16918234906699603, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.018, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.5096059702639268, -0.12025095517471886, 0.12966472724362962], "rotation": [[-0.16918234906699603, 0.9855847669095608, -0.0], [0.9855847669095608, 0.16918234906699603, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.024, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.18}}
+{"operation": "wait", "parameters": {"seconds": 0.6}}

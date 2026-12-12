@@ -1,0 +1,12 @@
+{"episode": 63, "stage": "released", "passed": true, "reason": ""}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.61, -0.11, 0.14478448853687897], "rotation": [[-0.26673143668883115, 0.9637708963658905, -0.0], [0.9637708963658905, 0.26673143668883115, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.61, -0.11, 0.029784489159567665], "rotation": [[-0.26673143668883115, 0.9637708963658905, -0.0], [0.9637708963658905, 0.26673143668883115, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.61, -0.11, 0.12478448915956766], "rotation": [[-0.26673143668883115, 0.9637708963658905, -0.0], [0.9637708963658905, 0.26673143668883115, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.018, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6096336119723824, -0.11004214492342577, 0.14968221283380606], "rotation": [[0.4168708024292107, 0.9089657496748851, 0.0], [0.9089657496748851, -0.4168708024292107, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.019, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6096376217379355, -0.10984066788262385, 0.049635614732958896], "rotation": [[0.4168708024292107, 0.9089657496748851, 0.0], [0.9089657496748851, -0.4168708024292107, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.015, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6093567562816857, -0.10981521686436505, 0.1296401937652494], "rotation": [[0.4168708024292107, 0.9089657496748851, 0.0], [0.9089657496748851, -0.4168708024292107, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.85}}

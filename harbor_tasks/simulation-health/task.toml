@@ -1,0 +1,14 @@
+schema_version = "1.4"
+
+[[artifacts]]
+source = "/app/health-result.json"
+destination = "health-result.json"
+
+[agent]
+timeout_sec = 120
+
+[verifier]
+timeout_sec = 30
+
+[environment]
+build_timeout_sec = 600

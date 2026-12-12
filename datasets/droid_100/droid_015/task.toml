@@ -1,0 +1,22 @@
+schema_version = "1.4"
+
+[[artifacts]]
+source = "/state/result.json"
+destination = "simulation-result.json"
+service = "simulation"
+
+[metadata]
+episode = 14
+
+[agent]
+timeout_sec = 420
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 30
+
+[verifier.env]
+DROID_EXPECTED_EPISODE = "14"
+
+[environment]
+build_timeout_sec = 600

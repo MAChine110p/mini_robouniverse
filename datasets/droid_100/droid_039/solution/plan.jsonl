@@ -1,0 +1,7 @@
+{"episode": 38, "stage": "blue_towel:slide_precontact", "passed": false, "reason": "blue_towel 沿目标方向移动 0.000 米，横向偏差 0.000 米"}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.8936216151181248, 0.12, 0.1327841476259649], "rotation": [[0.0, -0.876215908676647, 0.48191874977215593], [-1.0, -0.0, 0.0], [0.0, -0.48191874977215593, -0.876215908676647]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.8936216151181248, 0.12, 0.03278414762596489], "rotation": [[0.0, -0.876215908676647, 0.48191874977215593], [-1.0, -0.0, 0.0], [0.0, -0.48191874977215593, -0.876215908676647]], "tolerance": 0.018, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "wait", "parameters": {"seconds": 0.6}}

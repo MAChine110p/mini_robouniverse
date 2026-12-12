@@ -1,0 +1,7 @@
+{"episode": 78, "stage": "picked", "passed": true, "reason": ""}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6200005994386493, -0.08000003186108376, 0.17531176428241457], "rotation": [[4.047520249102038e-07, 0.9999999999999181, -0.0], [0.9999999999999181, -4.047520249102038e-07, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6200005723974549, -0.08000006450060819, 0.060311797019305335], "rotation": [[4.047520249102038e-07, 0.9999999999999181, -0.0], [0.9999999999999181, -4.047520249102038e-07, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6200005723974549, -0.08000006450060819, 0.15531179701930534], "rotation": [[4.047520249102038e-07, 0.9999999999999181, -0.0], [0.9999999999999181, -4.047520249102038e-07, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.018, "max_steps": 160}}

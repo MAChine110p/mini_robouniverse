@@ -1,0 +1,3 @@
+Preserve simulation request receipts for trajectory alignment. Use the provided robot_api client for every simulation observation and command. Keep ROBOT_TRACE_REQUESTS enabled. Each Python process prints a compact SIM_REQUEST_RANGE receipt on exit.
+
+Forward the result of each functions.exec shell command that calls robot_api with text(await tools.exec_command(...)), including its stderr. When a process yields a session ID, return the output of the polling calls as well, through process exit. Do not discard or redirect stderr. Avoid printing base64 images or other large values that could truncate receipts. Save images to files and view those separately. These receipts are only bookkeeping. Choose and execute all task actions yourself.

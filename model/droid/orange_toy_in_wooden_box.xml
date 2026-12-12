@@ -1,0 +1,112 @@
+<mujoco model="DROID 100 - Episode 66 - Orange toy in wooden box">
+  <compiler angle="radian"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic">
+    <flag multiccd="enable"/>
+  </option>
+  <statistic center="0.49 0 0.20" extent="1.4"/>
+  <visual>
+    <global offwidth="960" offheight="540"/>
+    <headlight ambient="0.40 0.40 0.39" diffuse="0.46 0.45 0.43"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.34 0.39 0.42" rgb2="0.72 0.73 0.71" width="128" height="128"/>
+    <texture name="wood" type="2d" file="wood.png"/>
+    <material name="table_wood" texture="wood" rgba="0.58 0.49 0.37 1" specular="0.17"/>
+    <material name="box_wood" rgba="0.86 0.77 0.55 1"/>
+    <material name="box_red" rgba="0.62 0.14 0.08 1"/>
+    <material name="toy_orange" rgba="0.82 0.42 0.075 1"/>
+    <material name="steel" rgba="0.59 0.61 0.62 1" specular="0.8" shininess="0.65"/>
+    <material name="cloth" rgba="0.23 0.62 0.38 1"/>
+  </asset>
+  <worldbody>
+    <light directional="true" pos="0.5 0.3 2" dir="-0.28 -0.25 -1" diffuse="0.48 0.48 0.45" castshadow="false"/>
+    <geom name="floor" type="plane" pos="0 0 -0.74" size="0 0 0.05" rgba="0.67 0.69 0.67 1"/>
+    <geom name="worktable" type="box" pos="0.651 0.024 -0.054" size="0.251 0.324 0.018"
+          material="table_wood" condim="6" friction="0.77 0.006 0.001"
+          priority="1" solref="0.005 1" solimp="0.97 0.99 0.001"/>
+    <replicate count="2" offset="0 0.52 0">
+      <geom name="table_leg_left" type="capsule" fromto="0.44 -0.236 -0.071 0.38 -0.236 -0.723"
+            size="0.016" rgba="0.10 0.10 0.10 1"/>
+      <geom name="table_leg_right" type="capsule" fromto="0.86 -0.236 -0.071 0.91 -0.236 -0.723"
+            size="0.016" rgba="0.10 0.10 0.10 1"/>
+      <geom name="table_brace" type="capsule" fromto="0.44 -0.236 -0.128 0.89 -0.236 -0.56"
+            size="0.008" rgba="0.14 0.14 0.14 1"/>
+    </replicate>
+    <geom name="robot_workbench" type="box" pos="0.055 0 -0.029" size="0.295 0.36 0.023" rgba="0.095 0.10 0.11 1"/>
+    <replicate count="2" offset="0 0.59 0">
+      <geom name="mount_rail" type="box" pos="0.05 -0.295 0.002" size="0.23 0.016 0.008" rgba="0.59 0.61 0.62 1"/>
+      <geom name="bench_leg" type="box" pos="0.06 -0.295 -0.396" size="0.030 0.030 0.344" rgba="0.13 0.14 0.15 1"/>
+    </replicate>
+    <geom name="rear_workbench" type="box" pos="1.21 -0.08 -0.037" size="0.20 0.70 0.026" rgba="0.77 0.77 0.74 1"/>
+    <geom name="rear_wall" type="box" pos="1.60 -0.05 0.24" size="0.022 1.26 0.98" rgba="0.60 0.63 0.63 1"/>
+    <replicate count="3" offset="0 0.31 0">
+      <geom name="lab_monitor" type="box" pos="1.31 -0.48 0.14" size="0.016 0.122 0.084" rgba="0.13 0.15 0.17 1"/>
+      <geom name="monitor_stand" type="box" pos="1.31 -0.48 0.024" size="0.015 0.017 0.036" rgba="0.14 0.16 0.18 1"/>
+    </replicate>
+
+    <camera name="overview" pos="-0.42 1.04 0.84" xyaxes="-0.73 -0.68 0 0.33 -0.36 0.87" fovy="49"/>
+    <camera name="exterior_image_1_left" pos="0.3466 0.5928 0.4653"
+            xyaxes="-0.6294 -0.7768 0.0183 0.5361 -0.4171 0.7339" fovy="61.88"/>
+    <camera name="exterior_image_2_left" pos="0.0815 -0.4866 0.2760"
+            xyaxes="0.6790 -0.7322 0.0539 0.2431 0.2936 0.9245" fovy="66.65"/>
+
+    <body name="wooden_box" pos="0.738 0.193 -0.036" euler="0 0 0.38">
+      <geom name="box_bottom" type="box" pos="0 0 0.005" size="0.124 0.077 0.005"
+            material="box_wood" condim="6" friction="0.85 0.006 0.001"/>
+      <geom name="box_near_end" type="box" pos="-0.12 0 0.047" size="0.005 0.077 0.047" material="box_red"/>
+      <geom name="box_far_end" type="box" pos="0.12 0 0.047" size="0.005 0.077 0.047" material="box_wood"/>
+      <replicate count="2" offset="0 0.144 0">
+        <geom name="box_side" type="box" pos="0 -0.072 0.044" size="0.115 0.005 0.044" material="box_wood"/>
+      </replicate>
+      <geom name="box_knob" type="ellipsoid" pos="-0.129 0 0.063" size="0.008 0.010 0.010" material="box_wood"/>
+      <!-- 盖板固定在视频中的半开位置，板面保留狭长提手孔。 -->
+      <geom name="lid_near" type="box" pos="0.027 0 0.092" size="0.021 0.076 0.004" material="box_wood"/>
+      <geom name="lid_far" type="box" pos="0.101 0 0.092" size="0.047 0.076 0.004" material="box_wood"/>
+      <replicate count="2" offset="0 0.109 0">
+        <geom name="lid_edge" type="box" pos="0.051 -0.0545 0.092" size="0.003 0.0215 0.004" material="box_wood"/>
+      </replicate>
+    </body>
+    <body name="orange_toy" pos="0.481 -0.169 -0.016" euler="0 0 -0.63">
+      <joint name="orange_toy_free" type="free" damping="0.004"/>
+      <!-- 用几个刚体碰撞几何近似视频中毛绒玩具的轮廓。 -->
+      <geom name="toy_body" type="ellipsoid" size="0.028 0.022 0.019" mass="0.024"
+            material="toy_orange" friction="1.0 0.007 0.001"/>
+      <geom name="toy_head" type="ellipsoid" pos="0.027 0 0.003" size="0.016 0.018 0.016" mass="0.008" material="toy_orange"/>
+      <replicate count="2" offset="0 0.019 0">
+        <geom name="toy_ear" type="capsule" fromto="0.034 -0.0095 0.008 0.057 -0.0095 0.013"
+              size="0.007" mass="0.002" material="toy_orange"/>
+        <geom name="toy_foot" type="ellipsoid" pos="-0.024 -0.0095 -0.007" size="0.017 0.012 0.010"
+              mass="0.003" material="toy_orange"/>
+      </replicate>
+      <geom name="toy_loop_top" type="capsule" fromto="-0.006 -0.008 0.023 0.018 -0.008 0.023"
+            size="0.0016" rgba="0.97 0.93 0.84 1" mass="0" contype="0" conaffinity="0"/>
+      <geom name="toy_loop_left" type="capsule" fromto="-0.013 -0.008 0.015 -0.006 -0.008 0.023"
+            size="0.0016" rgba="0.97 0.93 0.84 1" mass="0" contype="0" conaffinity="0"/>
+      <geom name="toy_loop_right" type="capsule" fromto="0.018 -0.008 0.023 0.024 -0.008 0.015"
+            size="0.0016" rgba="0.97 0.93 0.84 1" mass="0" contype="0" conaffinity="0"/>
+    </body>
+
+    <body name="shallow_steel_bowl" pos="0.643 -0.243 -0.036">
+      <geom name="steel_bowl_bottom" type="cylinder" pos="0 0 0.003" size="0.038 0.003" material="steel"/>
+      <replicate count="24" euler="0 0 0.26179939">
+        <geom name="steel_bowl_wall" type="box" pos="0.042 0 0.016" euler="0 0.35 0"
+              size="0.002 0.0063 0.014" material="steel"/>
+      </replicate>
+    </body>
+    <body name="folded_green_cloth" pos="0.644 -0.088 -0.031" euler="0 0 -0.76">
+      <geom name="cloth_base" type="box" size="0.078 0.037 0.004" material="cloth"/>
+      <geom name="cloth_fold_left" type="capsule" fromto="-0.066 -0.027 0.002 0.061 0.005 0.006"
+            size="0.008" material="cloth"/>
+      <geom name="cloth_fold_right" type="capsule" fromto="-0.068 0.029 0.002 0.066 0.027 0.003"
+            size="0.008" material="cloth"/>
+    </body>
+    <geom name="yellow_pepper" type="ellipsoid" pos="0.668 0.060 -0.019" size="0.026 0.021 0.017"
+          rgba="0.92 0.72 0.09 1"/>
+    <geom name="pepper_stem" type="capsule" fromto="0.647 0.060 -0.018 0.635 0.065 -0.014"
+          size="0.004" rgba="0.27 0.54 0.18 1"/>
+    <geom name="carrot" type="ellipsoid" pos="0.697 0.006 -0.024" size="0.042 0.013 0.012" euler="0 0 -0.26"
+          rgba="0.94 0.59 0.05 1"/>
+    <geom name="carrot_leaves" type="capsule" fromto="0.733 -0.004 -0.024 0.754 0.000 -0.020"
+          size="0.006" rgba="0.23 0.62 0.31 1"/>
+  </worldbody>
+</mujoco>

@@ -1,0 +1,12 @@
+{"episode": 42, "stage": "released", "passed": true, "reason": ""}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.644904400921096, -0.12998950495617265, 0.24406301425447452], "rotation": [[3.6061748914370764e-08, 0.9999999999999993, -0.0], [0.9999999999999993, -3.6061748914370764e-08, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.644895102884712, -0.1299884848640809, 0.12906299578404395], "rotation": [[3.6061748914370764e-08, 0.9999999999999993, -0.0], [0.9999999999999993, -3.6061748914370764e-08, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.644895102884712, -0.1299884848640809, 0.22406299578404396], "rotation": [[3.6061748914370764e-08, 0.9999999999999993, -0.0], [0.9999999999999993, -3.6061748914370764e-08, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.018, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6445119149195003, -0.1300349365120119, 0.24897828727339633], "rotation": [[0.7512804289404387, 0.6599831187924965, 0.0], [0.6599831187924965, -0.7512804289404387, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.019, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.644703783138947, -0.12970255564573874, 0.14564913836587345], "rotation": [[0.7512804289404387, 0.6599831187924965, 0.0], [0.6599831187924965, -0.7512804289404387, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.015, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6444501962044429, -0.12969050825561784, 0.22573916589464804], "rotation": [[0.7512804289404387, 0.6599831187924965, 0.0], [0.6599831187924965, -0.7512804289404387, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.85}}

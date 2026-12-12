@@ -1,0 +1,39 @@
+services:
+  main:
+    build:
+      context: ../../../_droid_runtime
+      dockerfile: agent.Dockerfile
+      args:
+        PYTHON_IMAGE: ${HARBOR_SMOKE_PYTHON_IMAGE:-python:3.12-slim}
+        NODE_IMAGE: ${HARBOR_SMOKE_NODE_IMAGE:-node:22.23.5-bookworm-slim}
+    environment:
+      ROBOT_API_URL: http://simulation:8000
+    networks: [default, robot]
+    depends_on:
+      simulation:
+        condition: service_healthy
+
+  simulation:
+    build:
+      context: ../../../_droid_runtime
+      dockerfile: simulation.Dockerfile
+      args:
+        PYTHON_IMAGE: ${HARBOR_SMOKE_PYTHON_IMAGE:-python:3.12-slim}
+      additional_contexts:
+        project_simulation: ../../../../simulation
+        project_evaluation: ../../../../evaluation
+        project_models: ../../../../model/droid
+    environment:
+      DROID_EPISODE: "17"
+    networks: [robot]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2).close()"]
+      interval: 2s
+      timeout: 3s
+      retries: 45
+
+networks:
+  robot:
+    internal: true

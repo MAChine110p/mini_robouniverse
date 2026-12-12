@@ -1,0 +1,29 @@
+{"episode": 28, "stage": "white_book:lost_grasp", "passed": false, "reason": "white_book 未在 tissue_box 的指定位置获得向上支撑，横向偏差 0.289 米"}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.5699999999989681, -0.160000000000332, 0.14478448853687897], "rotation": [[-0.23770262642713458, 0.9713379748520297, -0.0], [0.9713379748520297, 0.23770262642713458, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.5699999999989681, -0.160000000000332, 0.029784489159567662], "rotation": [[-0.23770262642713458, 0.9713379748520297, -0.0], [0.9713379748520297, 0.23770262642713458, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.5777114166994951, -0.162279624487125, 0.1397376786575267], "rotation": [[0.07488649908084676, 0.9971920638750663, -0.0], [0.9971920638750663, -0.07488649908084676, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.5777173795302228, -0.16243152128865995, 0.029784489075794614], "rotation": [[0.07488649908084676, 0.9971920638750663, -0.0], [0.9971920638750663, -0.07488649908084676, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.5851536201065548, -0.1644460006085184, 0.136320703408703], "rotation": [[-0.23848199842091503, 0.9711469180454453, -0.0], [0.9711469180454453, 0.23848199842091503, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.5850950394572813, -0.1644742764175272, 0.025784489086580684], "rotation": [[-0.23848199842091503, 0.9711469180454453, -0.0], [0.9711469180454453, 0.23848199842091503, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.5942149562391985, -0.16729801681492829, 0.13462444854319933], "rotation": [[0.07390300913612233, 0.9972654336938718, -0.0], [0.9972654336938718, -0.07390300913612233, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.594237678604623, -0.16749340569164028, 0.02578448905615199], "rotation": [[0.07390300913612233, 0.9972654336938718, -0.0], [0.9972654336938718, -0.07390300913612233, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6030398201493181, -0.17000522567598148, 0.1463895601813674], "rotation": [[-0.23945099146390725, 0.9709084522687769, -0.0], [0.9709084522687769, 0.23945099146390725, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6029568664199257, -0.17004288137554152, 0.03678448907178489], "rotation": [[-0.23945099146390725, 0.9709084522687769, -0.0], [0.9709084522687769, 0.23945099146390725, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6029568664199257, -0.17004288137554152, 0.1317844890717849], "rotation": [[-0.23945099146390725, 0.9709084522687769, -0.0], [0.9709084522687769, 0.23945099146390725, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.018, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6125484392628526, -0.17676428096669766, 0.1517844891590161], "rotation": [[0.07256631216043057, 0.9973635898404527, -0.0], [0.9973635898404527, -0.07256631216043057, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6125484392628581, -0.1767642809667026, 0.036784489159567654], "rotation": [[0.07256631216043057, 0.9973635898404527, -0.0], [0.9973635898404527, -0.07256631216043057, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6125484392628581, -0.1767642809667026, 0.13178448915956764], "rotation": [[0.07256631216043057, 0.9973635898404527, -0.0], [0.9973635898404527, -0.07256631216043057, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.018, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.6}}

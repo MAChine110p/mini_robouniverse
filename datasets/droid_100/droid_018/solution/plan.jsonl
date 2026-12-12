@@ -1,0 +1,6 @@
+{"episode": 17, "stage": "plaid_blanket:slide_approach", "passed": false, "reason": "plaid_blanket 沿目标方向移动 0.000 米，横向偏差 0.000 米"}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.16144011925588453, 0.06500010928207739, 0.13258545659922039], "rotation": [[6.100526359314869e-11, 0.876215908676647, 0.48191874977215593], [1.0, -6.962355167151122e-11, 0.0], [3.355289497623178e-11, 0.48191874977215593, -0.876215908676647]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "wait", "parameters": {"seconds": 0.6}}

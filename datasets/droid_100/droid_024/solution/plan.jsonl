@@ -1,0 +1,5 @@
+{"episode": 23, "stage": "joint_executed", "passed": true, "reason": ""}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.7500052251025052, 0.075, 0.3099993732646443], "rotation": [[1.0, 0.0, -0.0], [0.0, -1.0, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.25}}

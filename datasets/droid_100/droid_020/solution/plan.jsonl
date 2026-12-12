@@ -1,0 +1,12 @@
+{"episode": 19, "stage": "released", "passed": true, "reason": ""}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.53, 0.08999999999770045, 0.14478448853687897], "rotation": [[9.655176111787309e-26, 1.0, -0.0], [1.0, -9.655176111787309e-26, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.53, 0.08999999999770045, 0.029784489159567662], "rotation": [[9.655176111787309e-26, 1.0, -0.0], [1.0, -9.655176111787309e-26, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.53, 0.08999999999770045, 0.12478448915956766], "rotation": [[9.655176111787309e-26, 1.0, -0.0], [1.0, -9.655176111787309e-26, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.018, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6696727614950269, 0.04999527424675916, 0.1555927802012212], "rotation": [[9.655176111787309e-26, 1.0, -0.0], [1.0, -9.655176111787309e-26, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.024, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6693234349730545, 0.05000224489256619, 0.08223061504029448], "rotation": [[9.655176111787309e-26, 1.0, -0.0], [1.0, -9.655176111787309e-26, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6696727614950269, 0.04999527424675916, 0.1555927802012212], "rotation": [[9.655176111787309e-26, 1.0, -0.0], [1.0, -9.655176111787309e-26, -0.0], [0.0, 0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 1.0}}

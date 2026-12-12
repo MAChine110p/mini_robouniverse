@@ -1,1 +1,0 @@
-"""MuJoCo robot simulation environment."""

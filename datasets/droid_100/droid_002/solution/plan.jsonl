@@ -1,0 +1,10 @@
+{"episode": 1, "stage": "candy_bar:carry", "passed": false, "reason": "candy_bar 仍与夹指接触"}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.47999020607685206, -0.19000134158562507, 0.1448346735089883], "rotation": [[-0.3894380578615298, 0.9210526581520949, -0.0], [0.9210526581520949, 0.3894380578615298, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.4799878339843429, -0.1900014634196586, 0.029834666231953435], "rotation": [[-0.3894380578615298, 0.9210526581520949, -0.0], [0.9210526581520949, 0.3894380578615298, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.4799878339843429, -0.1900014634196586, 0.12483466623195344], "rotation": [[-0.3894380578615298, 0.9210526581520949, -0.0], [0.9210526581520949, 0.3894380578615298, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.018, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.9201285662049468, -0.0399554218386709, 0.37987654286932937], "rotation": [[-0.3894380578615298, 0.9210526581520949, -0.0], [0.9210526581520949, 0.3894380578615298, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.024, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "wait", "parameters": {"seconds": 0.6}}

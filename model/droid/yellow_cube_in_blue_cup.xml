@@ -1,0 +1,72 @@
+<mujoco model="DROID 100 - Episode 91 - Yellow cube in blue cup">
+  <compiler angle="radian"/>
+  <option timestep="0.001" integrator="implicitfast" cone="elliptic">
+    <flag multiccd="enable"/>
+  </option>
+  <statistic center="0.46 0 0.20" extent="1.4"/>
+  <visual>
+    <global offwidth="960" offheight="540"/>
+    <headlight ambient="0.40 0.40 0.40" diffuse="0.50 0.48 0.43"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.28 0.32 0.34" rgb2="0.59 0.61 0.61" width="128" height="128"/>
+    <texture name="wood" type="2d" file="wood.png"/>
+    <material name="wood" texture="wood" rgba="1 0.84 0.53 1" specular="0.22" shininess="0.24"/>
+    <material name="cup" rgba="0.09 0.43 0.57 1" specular="0.42" shininess="0.42"/>
+  </asset>
+  <worldbody>
+    <light directional="true" pos="0.5 0 2" dir="-0.25 0.22 -1" diffuse="0.54 0.51 0.43" castshadow="false"/>
+    <geom name="floor" type="plane" pos="0 0 -0.74" size="0 0 0.05" rgba="0.30 0.32 0.33 1"/>
+    <geom name="worktable" type="box" pos="0.578 -0.025 -0.018" size="0.268 0.447 0.018"
+          material="wood" condim="6" friction="0.76 0.006 0.001"
+          priority="1" solref="0.005 1" solimp="0.97 0.99 0.001"/>
+    <replicate count="2" offset="0.45 0 0">
+      <replicate count="2" offset="0 0.78 0">
+        <geom name="table_leg" type="box" pos="0.351 -0.412 -0.388" size="0.021 0.021 0.352" rgba="0.11 0.12 0.13 1"/>
+      </replicate>
+    </replicate>
+    <geom name="robot_workbench" type="box" pos="0.035 0 -0.029" size="0.275 0.53 0.023" rgba="0.12 0.13 0.14 1"/>
+    <replicate count="2" offset="0 0.86 0">
+      <geom name="mount_rail" type="box" pos="0.12 -0.43 0.002" size="0.18 0.014 0.008" rgba="0.35 0.38 0.40 1"/>
+      <geom name="bench_leg" type="box" pos="0.10 -0.43 -0.396" size="0.028 0.028 0.344" rgba="0.13 0.14 0.15 1"/>
+    </replicate>
+    <geom name="gray_partition" type="box" pos="0.89 0.10 0.08" size="0.014 0.50 0.82" rgba="0.42 0.43 0.42 1"/>
+    <geom name="ribbed_partition" type="box" pos="0.66 -0.52 0.08" size="0.25 0.016 0.82" rgba="0.51 0.55 0.55 1"/>
+    <replicate count="25" offset="0.02 0 0">
+      <geom name="partition_rib" type="box" pos="0.42 -0.502 0.08" size="0.003 0.003 0.82"
+            rgba="0.60 0.64 0.63 1" contype="0" conaffinity="0"/>
+    </replicate>
+    <geom name="yellow_tape" type="box" pos="0.78 0.33 0.0004" size="0.015 0.035 0.0004" euler="0 0 -0.32"
+          rgba="0.87 0.73 0.19 1" contype="0" conaffinity="0"/>
+
+    <camera name="overview" pos="-0.57 0.97 0.92" xyaxes="-0.68 -0.73 0 0.32 -0.30 0.89" fovy="45"/>
+    <camera name="exterior_image_1_left" pos="0.1848 -0.3285 0.3106"
+            xyaxes="0.4819 -0.8750 -0.0470 0.4174 0.1821 0.8903" fovy="70.40"/>
+    <camera name="exterior_image_2_left" pos="0.2364 0.6074 0.3002"
+            xyaxes="-0.7991 -0.6012 -0.0031 0.2155 -0.2911 0.9321" fovy="63.76"/>
+
+    <body name="blue_cup" pos="0.587 -0.038 0.0008">
+      <joint name="blue_cup_free" type="free" damping="0.003"/>
+      <geom name="cup_bottom" type="cylinder" pos="0 0 0.0035" size="0.0245 0.0035"
+            mass="0.060" material="cup" condim="6" friction="0.82 0.006 0.001"
+            priority="1" solref="0.005 1" solimp="0.97 0.99 0.001"/>
+      <!-- 杯壁向上外扩，独立底面承接方块。 -->
+      <replicate count="32" euler="0 0 0.19634954">
+        <geom name="cup_wall" type="box" pos="0.0275 0 0.039" euler="0 0.135 0"
+              size="0.002 0.0034 0.034" mass="0.001" material="cup"/>
+        <geom name="cup_rim" type="capsule" fromto="0.032 -0.0032 0.073 0.032 0.0032 0.073"
+              size="0.0016" mass="0.0001" material="cup"/>
+      </replicate>
+    </body>
+    <body name="yellow_cube" pos="0.585 0.107 0.0138" euler="0 0 0.31">
+      <joint name="yellow_cube_free" type="free" damping="0.001"/>
+      <geom name="yellow_block" type="box" size="0.013 0.013 0.013" mass="0.017"
+            rgba="0.93 0.69 0.035 1" friction="0.92 0.006 0.001"/>
+    </body>
+    <body name="green_cube" pos="0.429 0.213 0.0138" euler="0 0 -0.38">
+      <freejoint name="green_cube_free"/>
+      <geom name="green_block" type="box" size="0.013 0.013 0.013" mass="0.017"
+            rgba="0.075 0.43 0.30 1" friction="0.92 0.006 0.001"/>
+    </body>
+  </worldbody>
+</mujoco>

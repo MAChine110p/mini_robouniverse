@@ -1,0 +1,9 @@
+{"episode": 74, "stage": "已沿桌面移动杯子", "passed": true, "reason": ""}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6758516264232645, -0.026923953658746346, 0.14], "rotation": [[-0.9506656990656241, 0.31021722811615104, 0.0], [0.31021722811615104, 0.9506656990656241, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6758516264232645, -0.026923953658746346, 0.07492902629672801], "rotation": [[-0.9506656990656241, 0.31021722811615104, 0.0], [0.31021722811615104, 0.9506656990656241, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.01, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.48831940745250624, 0.0342010049634538, 0.07800475312032162], "rotation": [[-0.9506656990656241, 0.31021722811615104, 0.0], [0.31021722811615104, 0.9506656990656241, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.48831940745250624, 0.0342010049634538, 0.20800475312032163], "rotation": [[-0.9506656990656241, 0.31021722811615104, 0.0], [0.31021722811615104, 0.9506656990656241, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 1.0}}

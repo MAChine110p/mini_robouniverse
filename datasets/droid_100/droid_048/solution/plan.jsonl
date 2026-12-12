@@ -1,0 +1,12 @@
+{"episode": 47, "stage": "released", "passed": true, "reason": ""}
+{"operation": "wait", "parameters": {"seconds": 0.25}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.5900000092169317, -0.07499999613255379, 0.14499759897159828], "rotation": [[-6.832605528335533e-13, 1.0, -0.0], [1.0, 6.832605528335533e-13, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.02, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.5900000092168334, -0.07499999613268568, 0.02999759897581974], "rotation": [[-6.832605528335533e-13, 1.0, -0.0], [1.0, 6.832605528335533e-13, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.5900000092168334, -0.07499999613268568, 0.12499759897581975], "rotation": [[-6.832605528335533e-13, 1.0, -0.0], [1.0, 6.832605528335533e-13, -0.0], [0.0, -0.0, -1.0]], "tolerance": 0.018, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.5895015689909895, -0.07509775171033914, 0.14974259688063343], "rotation": [[-0.6816387600238342, 0.731688868873355, 0.0], [0.731688868873355, 0.6816387600238342, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.019, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.5898601234670072, -0.07515554316623521, 0.04598001806497136], "rotation": [[-0.6816387600238342, 0.731688868873355, 0.0], [0.731688868873355, 0.6816387600238342, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.015, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.5895276248983939, -0.07517615735244178, 0.12599521570743333], "rotation": [[-0.6816387600238342, 0.731688868873355, 0.0], [0.731688868873355, 0.6816387600238342, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 0.85}}

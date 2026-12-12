@@ -1,0 +1,14 @@
+# Local Python environments and generated caches
+/.venv/
+/.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# MuJoCo writes its diagnostic log in the process working directory
+MUJOCO_LOG.TXT
+
+# Downloaded source videos and local experiment outputs
+/data/datasets/droid_100/videos/
+/data/sft/*.jsonl
+/jobs/

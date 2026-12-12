@@ -1,0 +1,11 @@
+{"episode": 0, "stage": "释放完成", "passed": true, "reason": ""}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6139416472798976, 0.1850000283955918, 0.18], "rotation": [[-2.501141631461223e-08, 0.9999999999999997, 0.0], [0.9999999999999997, 2.501141631461223e-08, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.6139416472798976, 0.1850000283955918, 0.02123580146359033], "rotation": [[-2.501141631461223e-08, 0.9999999999999997, 0.0], [0.9999999999999997, 2.501141631461223e-08, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.01, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": true, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.6139416472798976, 0.1850000283955918, 0.18], "rotation": [[-2.501141631461223e-08, 0.9999999999999997, 0.0], [0.9999999999999997, 2.501141631461223e-08, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.5000028265682791, 0.024995332016705285, 0.18], "rotation": [[-2.501141631461223e-08, 0.9999999999999997, 0.0], [0.9999999999999997, 2.501141631461223e-08, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "move_pose", "parameters": {"position": [0.5000028265682791, 0.024995332016705285, 0.08434879680305336], "rotation": [[-2.501141631461223e-08, 0.9999999999999997, 0.0], [0.9999999999999997, 2.501141631461223e-08, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.012, "max_steps": 160}}
+{"operation": "grip", "parameters": {"close": false, "position": null}}
+{"operation": "move_pose", "parameters": {"position": [0.5000028265682791, 0.024995332016705285, 0.18], "rotation": [[-2.501141631461223e-08, 0.9999999999999997, 0.0], [0.9999999999999997, 2.501141631461223e-08, 0.0], [0.0, 0.0, -1.0]], "tolerance": 0.006, "max_steps": 160}}
+{"operation": "wait", "parameters": {"seconds": 1.0}}
